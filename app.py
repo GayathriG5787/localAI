@@ -1,4 +1,5 @@
-# streaming is false
+# Streaming is false
+# Prompt is given in the terminal
 
 import requests
 
@@ -19,6 +20,7 @@ def ask_ai(question):
         timeout=300
     )
 
+    # To check whether the HTTP request failed and to raise an exception if it did. 
     response.raise_for_status()
 
     data = response.json()
